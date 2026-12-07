@@ -2,7 +2,9 @@ Marketing Executive Summary Dashboard (Tableau)
 
 My recreation of the Executive Summary page from the TCS dashboard challenge. I built it in Tableau on a dummy dataset for 2023.
 
-![Dashboard](dashboard.png)
+Executive Summary quickview
+<img width="1600" height="900" alt="Executive_Summary" src="https://github.com/user-attachments/assets/4b61ccd2-fbd8-4b66-983b-f1fe395d4fb3" />
+
 Video walkthrough: [add link here]
 
 What's in this repo
