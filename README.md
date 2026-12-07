@@ -3,8 +3,9 @@ Marketing Executive Summary Dashboard (Tableau)
 My recreation of the Executive Summary page from the TCS dashboard challenge. I built it in Tableau on a dummy dataset for 2023.
 
 Executive Summary quickview
+<img width="1600" height="900" alt="Executive Summary" src="https://github.com/user-attachments/assets/135ca90b-69b0-4b3b-84fb-edefc2e3f02b" />
 
-Video walkthrough: [add link here]
+Video walkthrough: https://drive.google.com/file/d/1nx0sWOXlOPn84CvWIdJY-nfVFiLTkvJb/view?usp=drive_link
 
 What's in this repo
 `Marketing_Dashboard.twbx` is the packaged Tableau workbook, with the data inside. It opens in Tableau Public (free) or Tableau Desktop.
